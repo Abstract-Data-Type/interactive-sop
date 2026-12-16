@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Aadity's Interactive SOP</title>
+  <script type="module" crossorigin src="./assets/index-BkE2mV_e.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CjT5x4uD.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="avatar" aria-hidden="true">A</span><div><div class="name">Aadity's SOP</div><div class="badge">Fine-tuned on Aadity's SOP &middot; experimental</div></div></div>
+  <div class="actions">
+    <button id="ai" class="pill" type="button" aria-pressed="false" title="Runs a small AI right in your browser. No install; the first load takes a moment.">Local AI: off</button>
+    <button id="about" class="pill ghost" type="button">About</button>
+  </div>
+</header>
+
+<main id="scroll"><section id="chat" aria-live="polite" aria-label="Conversation"></section></main>
+
+<footer class="composer">
+  <div id="chips" class="chips"></div>
+  <form id="form" class="inputbar">
+    <label for="question" class="sr-only">Message Aadity's SOP</label>
+    <textarea id="question" rows="1" maxlength="600" placeholder="Ask about Aadity's research…" autocomplete="off"></textarea>
+    <button id="send" type="submit" aria-label="Send"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10.1 15 12 3.4 13.9z"/></svg></button>
+  </form>
+  <p class="fineprint">Replies are written by a small AI on your device and fact-checked against Aadity's SOP. Unsupported sentences are removed. What you type stays on your device.</p>
+</footer>
+
+<dialog id="dlg">
+  <form method="dialog" class="dlg-head"><h2>About this demo</h2><button class="pill ghost" aria-label="Close">Close</button></form>
+  <div class="about">
+    <p>Model: SmolLM2-135M-Instruct (Apache-2.0, Hugging Face), fine-tuned with LoRA on question-and-answer pairs written from Aadity's SOP, then quantized to 4-bit and run in your browser with Transformers.js. Each reply is automatically checked against her SOP; unsupported sentences are removed. Answers marked "Written by Aadity" are fixed text.</p>
+    <details><summary>Session measurements</summary><pre id="metrics">No measurements yet.</pre></details>
+  </div>
+</dialog>
+</body>
+</html>

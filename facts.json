@@ -1,0 +1,72 @@
+[
+  {
+    "id": "overview",
+    "title": "Overview of Aadity's background",
+    "text": "Aadity is applying to the Harvard Computer Science PhD program to build small language models that are hardware-efficient and specialized for specific tasks. She has taken classes on data systems, small LLMs, and computer architecture, and has hands-on experience in GPU profiling, CUDA graphs, designing libraries, quantization, and GPU optimization. Her research includes a quantization thesis with Prof. Stratos Idreos at Harvard, a reinforcement learning algorithm with Prof. Kianté Brantley that cut training time by 3x, gpudoctor, a library for diagnosing GPU workloads, and ecological analysis tools with Prof. Luca de Alfaro at UC Santa Cruz.",
+    "explain": "Here's her path in short: at UC Santa Cruz she made ecological analysis tools 2x to 10x faster with Prof. Luca de Alfaro. At Harvard she made a reinforcement learning algorithm train 3x faster with Prof. Kianté Brantley, and her thesis with Prof. Stratos Idreos shrinks small language models through quantization. Along the way she is building gpudoctor to diagnose slow GPU jobs. The common thread is efficiency, so useful AI can run on the machines people already own.",
+    "keywords": "background experience experiences summary summarize overview skills skill studied study classes courses education about who story overall strengths strength fit admit qualified qualifications profile resume cv projects project career journey path accomplishments"
+  },
+  {
+    "id": "goal",
+    "title": "Goal: small, specialized models",
+    "text": "Aadity is applying to the Harvard Computer Science PhD program. She wants to build small language models that are hardware-efficient and specialized for specific tasks, so people can run their own models locally on machines they already own while keeping their data private.",
+    "explain": "Aadity is applying to PhD programs because she wants AI small enough to run on the laptops and phones people already have: specialized little models that do one job well, keep your data on your device, and don't need a data center.",
+    "keywords": "goal goals future plans plan aspirations aspire phd apply applying application motivation hope hopes vision want"
+  },
+  {
+    "id": "thesis",
+    "title": "Thesis on quantization with Prof. Stratos Idreos",
+    "text": "At Harvard, Aadity works with Prof. Stratos Idreos on shrinking small language models such as SmolLM2-135M through quantization, developing her own quantization techniques. Her methods include fake quantization, mixed precision, quantization-aware training with LoRA, and teacher-student distillation.",
+    "explain": "Her thesis with Prof. Stratos Idreos is about shrinking small language models without breaking them. She takes a model like SmolLM2-135M, stores its numbers with fewer bits (quantization), and then uses LoRA fine-tuning and teacher-student distillation to win back accuracy that gets lost.",
+    "keywords": "thesis quantization quantize quantized compression compress research current master masters lab idreos llm language"
+  },
+  {
+    "id": "results",
+    "title": "Quantization results so far",
+    "text": "Aadity shrank SmolLM2 (135 million parameters) by 75% while retaining accuracy, with less than 0.5% difference, and for some benchmarks shrank it to 12.5% of its original size. She has quantized from 16-bit to 4-bit while preserving accuracy on many tasks, and to 2-bit for a subsection of tasks. Quantization shrinks storage, not the number of parameters. She is investigating where lower precision becomes harmful and whether fine-tuning or distillation can recover lost capability.",
+    "explain": "So far it's working: she shrank SmolLM2 (135 million parameters) by 75% with less than 0.5% difference in accuracy, and on some benchmarks down to 12.5% of its original size. In bit terms, she has quantized it from 16-bit to 4-bit while preserving accuracy on many tasks, and to 2-bit on some. Now she's investigating where lower precision becomes harmful.",
+    "keywords": "results result numbers achievements achieved accomplishments accuracy bits bit percent shrink smaller size"
+  },
+  {
+    "id": "rl",
+    "title": "Reinforcement learning with Prof. Kianté Brantley",
+    "text": "With Prof. Kianté Brantley, Aadity implemented a novel reinforcement learning algorithm in PyTorch with CUDA, cutting training time by 3x, and evaluated it in robotics and gaming environments. She found which computations added the most overhead and made them efficient.",
+    "explain": "With Prof. Kianté Brantley, she implemented a new reinforcement learning algorithm and made its training 3x faster. Her first speedups hurt performance, so she found which computations were the real overhead and rewrote just those, then tested it in robotics and gaming environments.",
+    "keywords": "reinforcement rl robotics robot games gaming pytorch cuda brantley speedup machine learning algorithm"
+  },
+  {
+    "id": "gpudoctor",
+    "title": "gpudoctor (GPU workload library, in progress)",
+    "text": "Aadity is developing gpudoctor, a library for diagnosing and improving research workloads on shared GPU clusters. It uses controlled experiments to find whether a job is limited by data loading, launch overhead, memory bandwidth, computation, or communication, and checks that speedups beat run-to-run noise without hurting model quality. In early experiments, CUDA Graphs made a stochastic-interpolant training and evaluation run about 6x faster on an H100.",
+    "explain": "gpudoctor is a library she's building to answer a simple question: why is my GPU job slow? Instead of guessing, it runs controlled experiments to see whether the job is limited by data loading, launch overhead, memory bandwidth, computation, or communication, and only counts a speedup if it beats normal run-to-run noise. In an early test, CUDA Graphs made one training run about 6x faster on an H100.",
+    "keywords": "gpudoctor gpu gpus bottleneck bottlenecks cluster profiling library tool tools h100 slow software"
+  },
+  {
+    "id": "ecoscape",
+    "title": "Ecoscape at UC Santa Cruz with Prof. Luca de Alfaro",
+    "text": "At UC Santa Cruz, Aadity worked with Prof. Luca de Alfaro on open-source ecological analysis tools funded by Google Research, including Ecoscape and the California Futures Browser, which help researchers understand habitat connectivity and species movement. She sped up the algorithm by 2x to 10x and connected the pipeline to a browser so researchers could use the results.",
+    "explain": "Her interest in efficiency started at UC Santa Cruz with Prof. Luca de Alfaro, on open-source ecology tools funded by Google Research. She made the habitat-connectivity analysis 2x to 10x faster and connected it to a browser so researchers could actually use the results.",
+    "keywords": "ecoscape ecology ecological environmental environment habitat species santa cruz ucsc google before earlier undergrad started began"
+  },
+  {
+    "id": "faculty",
+    "title": "Harvard faculty and professors she would like to work with",
+    "text": "Aadity is interested in Prof. Yilun Du's work on compositional intelligence and multiagent systems, Prof. Juncheng Yang's work on efficient systems for serving AI, and Prof. Vijay Janapa Reddi's work on efficient machine learning systems and how compression precision affects latency, memory and energy on real hardware. Interest is not a confirmed collaboration.",
+    "explain": "At Harvard she's drawn to Prof. Yilun Du's work on how models can work together, Prof. Juncheng Yang's work on serving AI efficiently, and Prof. Vijay Janapa Reddi's work on how compression choices turn into real latency, memory and energy savings. These are research interests, not existing collaborations.",
+    "keywords": "professors professor faculty advisor advisors pi pis lab labs du yilun juncheng yang reddi vijay"
+  },
+  {
+    "id": "values",
+    "title": "Why small models: jugaad and philosophy",
+    "text": "Aadity believes we do not need AI for everything, but we do need good infrastructure, so the AI we use can be much smaller. She values jugaad, a Hindi word for a resourceful fix in times of scarcity. She hopes small local models can reduce the need for new data centers, make AI cheaper for schools, and use every scrap, bit and atom of the machines we already own.",
+    "explain": "Her philosophy: we don't need AI for everything, we need good infrastructure, so the AI we do use can be small. She calls her approach jugaad, a Hindi word for a resourceful fix when resources are scarce: use every bit of the hardware we already own, make AI cheaper for schools, and avoid building more data centers.",
+    "keywords": "why small tiny efficiency efficient matter matters philosophy jugaad privacy environment data centers believe beliefs care values"
+  },
+  {
+    "id": "about-me",
+    "title": "Who are you? About this demo",
+    "text": "This page runs a stock SmolLM2-135M-Instruct model in your browser. It has not been fine-tuned on Aadity's material yet; it only reads these notes. Your questions are not sent to a server.",
+    "explain": "I'm a small chat version of Aadity's statement of purpose. My replies come from a 135-million-parameter model running in your browser. It hasn't been trained on her material yet, so every reply is checked against her SOP, and anything I can't find there gets flagged.",
+    "keywords": "who you are demo bot model chatbot"
+  }
+]
