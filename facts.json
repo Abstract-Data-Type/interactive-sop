@@ -2,23 +2,37 @@
   {
     "id": "overview",
     "title": "Overview of Aadity's background",
-    "text": "Aadity is applying to the Harvard Computer Science PhD program to build small language models that are hardware-efficient and specialized for specific tasks. She has taken classes on data systems, small LLMs, and computer architecture, and has hands-on experience in GPU profiling, CUDA graphs, designing libraries, quantization, and GPU optimization. Her research includes a quantization thesis with Prof. Stratos Idreos at Harvard, a reinforcement learning algorithm with Prof. Kianté Brantley that cut training time by 3x, gpudoctor, a library for diagnosing GPU workloads, and ecological analysis tools with Prof. Luca de Alfaro at UC Santa Cruz.",
-    "explain": "Here's her path in short: at UC Santa Cruz she made ecological analysis tools 2x to 10x faster with Prof. Luca de Alfaro. At Harvard she made a reinforcement learning algorithm train 3x faster with Prof. Kianté Brantley, and her thesis with Prof. Stratos Idreos shrinks small language models through quantization. Along the way she is building gpudoctor to diagnose slow GPU jobs. The common thread is efficiency, so useful AI can run on the machines people already own.",
+    "text": "Aadity is applying to the Master's of Media Arts and Sciences at MIT to build small language models that are hardware-efficient and specialized for specific tasks. She has taken classes on data systems, small LLMs, and computer architecture, plus How to Make Almost Anything at MIT, and has hands-on experience in GPU profiling, CUDA graphs, designing libraries, quantization, and GPU optimization. At Harvard she works with Prof. Stratos Idreos on shrinking small language models through quantization. She worked with Prof. Kianté Brantley to implement reinforcement learning algorithms efficiently, cutting training time by 3x. She is developing gpudoctor, a library for diagnosing GPU workloads, and worked with Prof. Luca de Alfaro at UC Santa Cruz on ecological analysis tools.",
+    "explain": "Here's her path in short: at UC Santa Cruz she made ecological analysis tools 2x to 10x faster with Prof. Luca de Alfaro. At Harvard she made a reinforcement learning algorithm train 3x faster with Prof. Kianté Brantley. Her thesis with Prof. Stratos Idreos shrinks small language models through quantization, and in How to Make Almost Anything at MIT she put quantized, pruned models on tiny Xiao chips. The common thread is efficiency, so useful AI can run on the machines people already own.",
     "keywords": "background experience experiences summary summarize overview skills skill studied study classes courses education about who story overall strengths strength fit admit qualified qualifications profile resume cv projects project career journey path accomplishments"
   },
   {
     "id": "goal",
-    "title": "Goal: small, specialized models",
-    "text": "Aadity is applying to the Harvard Computer Science PhD program. She wants to build small language models that are hardware-efficient and specialized for specific tasks, so people can run their own models locally on machines they already own while keeping their data private.",
-    "explain": "Aadity is applying to PhD programs because she wants AI small enough to run on the laptops and phones people already have: specialized little models that do one job well, keep your data on your device, and don't need a data center.",
-    "keywords": "goal goals future plans plan aspirations aspire phd apply applying application motivation hope hopes vision want"
+    "title": "Goal: the Media Lab and small, specialized models",
+    "text": "Aadity is interested in the Master's of Media Arts and Sciences at MIT because of her aspirations in building small language models that are hardware-efficient and specialized for specific tasks. She wants to build small models that run locally on our own machines while maintaining privacy, and hopes her work contributes to research at the Media Lab.",
+    "explain": "Aadity is applying to the Media Lab's Master's in Media Arts and Sciences because she wants to build small language models that are hardware-efficient and specialized for specific tasks: AI that runs locally on the machines people already own, while keeping their data private.",
+    "keywords": "goal goals future plans plan aspirations aspire master masters program apply applying application motivation hope hopes vision want mit media lab mas arts sciences why"
+  },
+  {
+    "id": "faculty",
+    "title": "Media Lab groups and professors she is interested in",
+    "text": "Aadity is interested in Prof. Fadel Adib's Signal Kinetics group, particularly how small models could interpret sensor data locally and help devices adapt to changing environments with limited resources. She is interested in Prof. Neil Gershenfeld's Center for Bits and Atoms, to explore how computation and physical design can work together to build compact, locally intelligent devices. She is fascinated by Prof. Ramesh Raskar's Camera Culture group and Project NANDA, particularly how small, specialized models could work together as agents while giving people greater control over their own tools and information.",
+    "explain": "At the Media Lab, she's drawn to three groups. In Prof. Fadel Adib's Signal Kinetics group, she's interested in how small models could interpret sensor data locally. At Prof. Neil Gershenfeld's Center for Bits and Atoms, she'd like to explore how computation and physical design can build compact, locally intelligent devices. And in Prof. Ramesh Raskar's Camera Culture group and Project NANDA, she's fascinated by how small, specialized models could work together as agents.",
+    "keywords": "professors professor faculty advisor advisors pi pis lab labs group groups media adib fadel signal kinetics gershenfeld neil bits atoms cba raskar ramesh camera culture nanda agents sensors sensing devices work with"
+  },
+  {
+    "id": "htmaa",
+    "title": "How to Make Almost Anything, Xiao chips, and the Fab Lab project",
+    "text": "Aadity has taken How to Make Almost Anything at MIT. She enjoyed quantizing and pruning her models and often put them on tiny Xiao chips to test how far she could take them. She is in the process of beginning a project with Prof. Neil Gershenfeld on hosting small language models on economical GPUs for remote Fab Lab locations.",
+    "explain": "In How to Make Almost Anything at MIT, she quantized and pruned her models and often put them on tiny Xiao chips to see how far she could take them. Next, she's beginning a project with Prof. Neil Gershenfeld on hosting small language models on economical GPUs for remote Fab Lab locations.",
+    "keywords": "how make almost anything htmaa class course xiao chip chips microcontroller hardware prune pruning pruned fab lab labs remote economical gpus devices tiny embedded mit gershenfeld project hands-on build built"
   },
   {
     "id": "thesis",
     "title": "Thesis on quantization with Prof. Stratos Idreos",
     "text": "At Harvard, Aadity works with Prof. Stratos Idreos on shrinking small language models such as SmolLM2-135M through quantization, developing her own quantization techniques. Her methods include fake quantization, mixed precision, quantization-aware training with LoRA, and teacher-student distillation.",
     "explain": "Her thesis with Prof. Stratos Idreos is about shrinking small language models without breaking them. She takes a model like SmolLM2-135M, stores its numbers with fewer bits (quantization), and then uses LoRA fine-tuning and teacher-student distillation to win back accuracy that gets lost.",
-    "keywords": "thesis quantization quantize quantized compression compress research current master masters lab idreos llm language"
+    "keywords": "thesis quantization quantize quantized compression compress research current  lab idreos llm language"
   },
   {
     "id": "results",
@@ -49,16 +63,9 @@
     "keywords": "ecoscape ecology ecological environmental environment habitat species santa cruz ucsc google before earlier undergrad started began"
   },
   {
-    "id": "faculty",
-    "title": "Harvard faculty and professors she would like to work with",
-    "text": "Aadity is interested in Prof. Yilun Du's work on compositional intelligence and multiagent systems, Prof. Juncheng Yang's work on efficient systems for serving AI, and Prof. Vijay Janapa Reddi's work on efficient machine learning systems and how compression precision affects latency, memory and energy on real hardware. Interest is not a confirmed collaboration.",
-    "explain": "At Harvard she's drawn to Prof. Yilun Du's work on how models can work together, Prof. Juncheng Yang's work on serving AI efficiently, and Prof. Vijay Janapa Reddi's work on how compression choices turn into real latency, memory and energy savings. These are research interests, not existing collaborations.",
-    "keywords": "professors professor faculty advisor advisors pi pis lab labs du yilun juncheng yang reddi vijay"
-  },
-  {
     "id": "values",
     "title": "Why small models: jugaad and philosophy",
-    "text": "Aadity believes we do not need AI for everything, but we do need good infrastructure, so the AI we use can be much smaller. She values jugaad, a Hindi word for a resourceful fix in times of scarcity. She hopes small local models can reduce the need for new data centers, make AI cheaper for schools, and use every scrap, bit and atom of the machines we already own.",
+    "text": "Aadity wants to build small models that run locally on our machines while maintaining privacy. Her approach is jugaad, a Hindi word for a resourceful fix in times of scarcity, or scrappy innovation over conventional thinking. She hopes small local models let every researcher safely use their own models, protect the environment from more data centers, use the computational resources we already own, and make AI cheaper for educational institutions, using every scrap, bit, and atom in our machines and mathematics.",
     "explain": "Her philosophy: we don't need AI for everything, we need good infrastructure, so the AI we do use can be small. She calls her approach jugaad, a Hindi word for a resourceful fix when resources are scarce: use every bit of the hardware we already own, make AI cheaper for schools, and avoid building more data centers.",
     "keywords": "why small tiny efficiency efficient matter matters philosophy jugaad privacy environment data centers believe beliefs care values"
   },
