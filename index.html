@@ -3,11 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Aadity's Interactive SOP</title>
-  <script type="module" crossorigin src="./assets/index-Bz3AFhYZ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CjT5x4uD.css">
+<title>Aadity Sharma</title>
+  <script type="module" crossorigin src="./assets/index-BpU5OvCj.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ByScwUtL.css">
 </head>
 <body>
+<nav class="tabstrip" role="tablist" aria-label="Pages">
+  <button class="tab" role="tab" id="tabbtn-sop" aria-controls="tab-sop" data-tab="sop"><span class="tab-icon" aria-hidden="true">A</span><span class="tab-title">Interactive SOP · MIT Media Lab</span></button>
+  <button class="tab" role="tab" id="tabbtn-portfolio" aria-controls="tab-portfolio" data-tab="portfolio"><span class="tab-icon green" aria-hidden="true">P</span><span class="tab-title">Portfolio</span></button>
+</nav>
+
+<section id="tab-sop" class="panel" role="tabpanel" aria-labelledby="tabbtn-sop">
 <header class="topbar">
   <div class="brand"><span class="avatar" aria-hidden="true">A</span><div><div class="name">Aadity's SOP</div><div class="badge">Fine-tuned on Aadity's SOP &middot; experimental</div></div></div>
   <div class="actions">
@@ -27,6 +33,17 @@
   </form>
   <p class="fineprint">Replies are written by a small AI on your device and fact-checked against Aadity's SOP. Unsupported sentences are removed. What you type stays on your device.</p>
 </footer>
+</section>
+
+<section id="tab-portfolio" class="panel" role="tabpanel" aria-labelledby="tabbtn-portfolio" hidden>
+  <div class="folio">
+    <header class="folio-head">
+      <span class="avatar big" aria-hidden="true">A</span>
+      <div><h1>Aadity Sharma</h1><p class="folio-sub">Small, efficient AI and the hardware it runs on.</p></div>
+    </header>
+    <div id="folio-items" class="folio-grid"></div>
+  </div>
+</section>
 
 <dialog id="dlg">
   <form method="dialog" class="dlg-head"><h2>About this demo</h2><button class="pill ghost" aria-label="Close">Close</button></form>
