@@ -1,6 +1,6 @@
 {
   "_attn_implementation_autoset": true,
-  "_name_or_path": "artifacts/mit-sop-lora-merged",
+  "_name_or_path": "artifacts/distill-B-merged",
   "architectures": [
     "LlamaForCausalLM"
   ],
