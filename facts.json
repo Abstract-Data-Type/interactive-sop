@@ -22,11 +22,22 @@
   ]
  },
  {
+  "id": "gershenfeld",
+  "title": "Project with Prof. Neil Gershenfeld (Fab Labs)",
+  "text": "Aadity is in the process of beginning a project with Prof. Neil Gershenfeld on hosting small language models on economical GPUs for remote Fab Lab locations. She is also interested in his Center for Bits and Atoms, where she would like to explore how computation and physical design can work together to build compact, locally intelligent devices, building on her experience in How to Make Almost Anything.",
+  "explain": "Yes: she's in the process of beginning a project with Prof. Neil Gershenfeld on hosting small language models on economical GPUs for remote Fab Lab locations. It connects to her interest in his Center for Bits and Atoms, where she'd like to explore how computation and physical design can build compact, locally intelligent devices, building on what she did in How to Make Almost Anything.",
+  "keywords": "gershenfeld neil work works working with collaborate collaboration project fab lab labs remote economical gpus center bits atoms cba",
+  "paras": [
+   1,
+   2
+  ]
+ },
+ {
   "id": "faculty",
   "title": "Media Lab groups and professors she is interested in",
   "text": "Aadity is interested in Prof. Fadel Adib's Signal Kinetics group, particularly how small models could interpret sensor data locally and help devices adapt to changing environments with limited resources. She is interested in Prof. Neil Gershenfeld's Center for Bits and Atoms, to explore how computation and physical design can work together to build compact, locally intelligent devices. She is fascinated by Prof. Ramesh Raskar's Camera Culture group and Project NANDA, particularly how small, specialized models could work together as agents while giving people greater control over their own tools and information.",
   "explain": "At the Media Lab, she's drawn to three groups. In Prof. Fadel Adib's Signal Kinetics group, she's interested in how small models could interpret sensor data locally. At Prof. Neil Gershenfeld's Center for Bits and Atoms, she'd like to explore how computation and physical design can build compact, locally intelligent devices. And in Prof. Ramesh Raskar's Camera Culture group and Project NANDA, she's fascinated by how small, specialized models could work together as agents.",
-  "keywords": "professors professor faculty advisor advisors pi pis lab labs group groups media adib fadel signal kinetics gershenfeld neil bits atoms cba raskar ramesh camera culture nanda agents sensors sensing devices work with",
+  "keywords": "professors professor faculty advisor advisors pi pis lab labs group groups media adib fadel signal kinetics gershenfeld neil bits atoms cba raskar ramesh camera culture nanda agents sensors sensing devices",
   "paras": [
    1
   ]
