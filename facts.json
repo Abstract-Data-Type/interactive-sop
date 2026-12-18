@@ -79,7 +79,7 @@
   "id": "rl",
   "title": "Reinforcement learning with Prof. Kianté Brantley",
   "text": "At Harvard, working with Prof. Kianté Brantley, Aadity implemented a novel reinforcement learning algorithm in PyTorch with CUDA, cutting training time by 3x, and evaluated it in robotics and gaming environments. She found which computations added the most overhead and made them efficient.",
-  "explain": "With Prof. Kianté Brantley, she implemented a new reinforcement learning algorithm and made its training 3x faster. Her first speedups hurt performance, so she found which computations were the real overhead and rewrote just those, then tested it in robotics and gaming environments.",
+  "explain": "At Harvard, with Prof. Kianté Brantley, she implemented a new reinforcement learning algorithm and made its training 3x faster. Her first speedups hurt performance, so she found which computations were the real overhead and rewrote just those, then tested it in robotics and gaming environments.",
   "keywords": "reinforcement rl robotics robot games gaming pytorch cuda brantley speedup machine learning algorithm",
   "paras": [
    5,
